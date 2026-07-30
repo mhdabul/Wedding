@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Nikah Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html,body{
+width:100%;
+height:100%;
+overflow:hidden;
+font-family:'Cormorant Garamond',serif;
+}
+
+body{
+
+background:url("1000186825.jpg") center center/cover no-repeat;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+position:relative;
+
+}
+
+body::before{
+
+content:"";
+position:absolute;
+left:0;
+top:0;
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.18);
+
+}
+.card{
+
+position:relative;
+
+width:90%;
+max-width:390px;
+
+max-height:88vh;
+
+padding:35px 28px;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+
+text-align:center;
+
+border-radius:30px;
+
+background:rgba(255,255,255,.14);
+
+backdrop-filter:blur(16px);
+-webkit-backdrop-filter:blur(16px);
+
+border:1px solid rgba(255,255,255,.35);
+
+box-shadow:0 10px 40px rgba(0,0,0,.28);
+
+animation:fade .8s ease;
+
+z-index:2;
+
+overflow-y:auto;
+
+} 
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(25px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+.bismillah{
+font-size:48px;
+color:#F7D774;
+margin-bottom:35px;
+text-shadow:0 2px 8px rgba(0,0,0,.25);
+}
+.greeting{
+font-family:'Alex Brush',cursive;
+font-size:40px;
+line-height:1.25;
+color:#ffffff;
+margin-bottom:45px;
+}
+
+.text{
+
+font-size:22px;
+
+line-height:1.9;
+
+color:#fff;
+
+margin-bottom:25px;
+
+}
+.btn{
+display:inline-block;
+margin-top:15px;
+padding:15px 36px;
+border-radius:50px;
+background:#D9829B;
+color:#fff;
+text-decoration:none;
+font-size:19px;
+font-weight:600;
+transition:.3s;
+box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.btn:hover{
+
+transform:translateY(-2px);
+
+background:#c96e89;
+
+}
+.action-box{
+
+flex:1;
+
+padding:16px 10px;
+
+text-align:center;
+
+border-radius:18px;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(10px);
+
+-webkit-backdrop-filter:blur(10px);
+
+border:1px solid rgba(255,255,255,.25);
+
+box-shadow:0 6px 18px rgba(0,0,0,.18);
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.action-box:hover{
+
+transform:translateY(-3px);
+
+}
+
+.icon{
+
+font-size:28px;
+
+margin-bottom:8px;
+
+}
+
+.label{
+
+font-size:16px;
+
+font-weight:600;
+
+color:#ffffff;
+
+}
+@media(max-width:480px){
+
+.card{
+
+width:90%;
+
+max-width:390px;
+
+
+
+padding:30px 22px;
+
+}
+
+.greeting{
+
+font-size:34px;
+
+}
+
+.text{
+
+font-size:19px;
+
+}
+
+.bismillah{
+
+font-size:42px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+<div class="card" id="page1"
+style="justify-content:flex-start;padding-top:45px;">
+
+<div class="bismillah">﷽</div>
+
+<div class="greeting">
+Assalamu Alaikum<br>
+Wa Rahmatullahi<br>
+Wa Barakatuh
+</div>
+
+<div class="text">
+With the blessings of Allah (SWT),<br>
+we warmly invite you to our Nikah ceremony.
+</div>
+
+<a href="#" class="btn" onclick="showInvitation();return false;">
+View Invitation
+</a>
+
+</div>
+<!-- ================= SECOND PAGE ================= -->
+
+<div class="card" id="page2" style="display:none;">
+<div style="
+position:absolute;
+top:20px;
+left:22px;
+">
+
+<a href="#" onclick="showHome();return false;"
+style="text-decoration:none;
+font-size:28px;
+color:#F7D774;
+font-weight:bold;">
+←
+</a>
+
+</div>
+
+<div class="bismillah">﷽</div>
+
+<div style="
+font-size:20px;
+color:#ffffff;
+margin-bottom:20px;">
+
+Together with our families
+
+</div>
+
+<div style="
+font-family:'Alex Brush',cursive;
+font-size:46px;
+color:#6B0F1A;
+line-height:1.2;">
+
+Abul
+
+<span style="color:#F7D774;">&nbsp;♥&nbsp;</span>
+
+Sireen
+
+</div>
+
+<div style="
+margin-top:25px;
+font-size:19px;
+line-height:1.1;
+color:#fff;">
+
+"And among His signs is that He created
+for you mates from among yourselves
+that you may find tranquility in them."
+
+<br><br>
+<b>(Qur'an 30:21)</b>
+</div>
+
+<div style="
+margin-top:10px;
+font-size:30px;
+font-family:'Alex Brush',cursive;
+color:#F7D774;">
+<a href="#"
+class="btn"
+onclick="showPage3();return false;">
+Wedding Blessings →
+</a>
+
+</div>
+
+<div style="
+margin-top:18px;
+font-size:22px;
+color:#fff;
+line-height:1.8;">
+
+📅 Sunday, 20 September 2026
+
+<br>
+
+🕒 11:00 AM
+
+<br>
+
+📍 Chennai
+
+</div>
+
+</div>
+<!-- ================= PAGE 3 ================= -->
+
+<div class="card" id="page3" style="display:none;">
+
+<div style="
+position:absolute;
+top:20px;
+left:22px;
+">
+
+<a href="#" onclick="showPage2();return false;"
+style="
+text-decoration:none;
+font-size:28px;
+color:#F7D774;
+font-weight:bold;">
+←
+</a>
+
+</div>
+
+
+<div style="
+font-size:40px;
+font-family:'Alex Brush',cursive;
+color:#6B0F1A;
+margin-top:20px;
+margin-bottom:30px;">
+
+Wedding Dua
+
+</div>
+
+<div style="
+font-size:24px;
+line-height:1.8;
+color:#ffffff;
+margin-bottom:18px;">
+
+بارك الله لك<br>
+وبارك عليك<br>
+وجمع بينكما في خير
+
+</div>
+
+<div style="
+font-size:20px;
+line-height:1.8;
+color:#ffffff;
+margin-bottom:18px;">
+
+Barakallahu laka wa<br>
+baraka 'alayka wa<br>
+jama'a baynakuma fi khayr.
+
+</div>
+
+<div style="
+font-size:18px;
+line-height:1.8;
+color:#ffffff;
+margin-bottom:30px;">
+
+May Allah bless both of you,<br>
+shower His blessings upon you,<br>
+and unite you together in goodness.
+
+</div>
+
+<div style="
+height:1px;
+background:rgba(247,215,116,.6);
+margin:25px 0 30px;">
+</div>
+<div style="
+display:flex;
+justify-content:space-between;
+gap:12px;">
+
+<!-- Calendar -->
+<a class="action-box"
+href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Nikah+Ceremony+-+Abul+%26+Sireen&dates=20260910T053000Z/20260910T063000Z&location=Ujala+Tower,+Chennai&details=Assalamu+Alaikum!+We+warmly+invite+you+to+our+Nikah+Ceremony."
+target="_blank"
+style="text-decoration:none;color:white;">
+
+<div class="icon">📆</div>
+<div class="label">Add to Calendar</div>
+
+</a>
+
+<!-- Location -->
+<a class="action-box"
+href="https://maps.app.goo.gl/KbmHxjsi8CraGoEn7?g_st=ac"
+target="_blank"
+style="text-decoration:none;color:white;">
+
+<div class="icon">📍</div>
+<div class="label">Location</div>
+
+</a>
+
+<!-- Contact -->
+<a class="action-box"
+href="tel:+918883895153"
+style="text-decoration:none;color:white;">
+
+<div class="icon">📲</div>
+<div class="label">Contact</div>
+
+</a>
+
+</div>
+<script>
+
+const page1 = document.getElementById("page1");
+const page2 = document.getElementById("page2");
+const page3 = document.getElementById("page3");
+
+function showInvitation(){
+
+page1.style.display="none";
+page2.style.display="block";
+page3.style.display="none";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+function showHome(){
+
+page1.style.display="block";
+page2.style.display="none";
+page3.style.display="none";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+function showPage3(){
+
+page1.style.display="none";
+page2.style.display="none";
+page3.style.display="block";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+function showPage2(){
+
+page1.style.display="none";
+page2.style.display="block";
+page3.style.display="none";
+
+window.scrollTo({
+top:0,
+behavior:"smooth"
+});
+
+}
+
+</script>
+
+</body>
+</html>
